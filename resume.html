@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="description" content="Public resume of Srijan Erigela — software engineering, ML systems research, and selected projects.">
+  <title>Resume — Srijan Erigela</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .resume-nav { display:flex; align-items:center; justify-content:space-between; gap: 12px; padding: 12px 0; }
+    .resume-page { margin-block: 36px; padding: 34px; background: var(--canvas); border:1px solid var(--line); border-radius: var(--radius); }
+    .resume-heading { border-bottom:1px solid var(--line); padding-bottom:18px; }
+    .resume-heading h1 { font-size:clamp(30px,6vw,46px); font-weight:700; color:var(--white); letter-spacing:-.035em; }
+    .resume-heading p { margin-top:5px; color:var(--muted); font-size:14px; }
+    .resume-links { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:8px; color:var(--muted); font-size:11px; }
+    .resume-links a:hover, .resume-details a:hover { color:var(--green); text-decoration:underline; }
+    .resume-section { margin-top:22px; }
+    .resume-section h2 { text-transform:uppercase; letter-spacing:.065em; font:600 11px/1.4 var(--mono); color:var(--muted); padding-bottom:7px; border-bottom:1px solid var(--line); margin-bottom:10px; }
+    .resume-entry + .resume-entry { margin-top:12px; }
+    .resume-entry-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:2px 12px; }
+    .resume-entry h3 { color:var(--white); font-size:14px; font-weight:600; }
+    .resume-when { color:var(--subtle); font:400 10px/1.5 var(--mono); }
+    .resume-details { color:var(--muted); font-size:12px; line-height:1.55; margin-top:3px; }
+    .resume-details strong { color:var(--text); font-weight:600; }
+    .resume-bullets { color:var(--muted); font-size:12px; line-height:1.55; padding-left:16px; margin-top:4px; }
+    .resume-bullets li+li { margin-top:3px; }
+    .resume-page a { overflow-wrap:anywhere; }
+    .resume-footer { margin:0 auto 30px; text-align:center; }
+    @media(max-width:510px){.resume-page{padding:18px;margin-block:20px}.resume-section{margin-top:20px}.resume-entry h3{font-size:13px}}
+    @page{size:letter;margin:.44in}
+    @media print {
+      :root { color-scheme: light; --canvas:#fff;--white:#111;--text:#111;--muted:#222;--subtle:#444;--line:#bbb; }
+      body { font-size:10pt; background:#fff; color:#111; }
+      body::before,body::after,.site-header,.resume-footer,.skip-link { display:none!important; }
+      .container { width:auto; max-width:none; margin:0; }
+      .resume-page { border:0; padding:0; margin:0; border-radius:0; }
+      .resume-heading { padding-bottom:8px; }
+      .resume-heading h1 { font-size:23pt; }
+      .resume-heading p { font-size:10pt; margin-top:2px; }
+      .resume-links { margin-top:4px; font-size:8.5pt; }
+      .resume-section { margin-top:10px; }
+      .resume-section h2 { font:700 9pt/1.2 var(--font); padding-bottom:3px; margin-bottom:5px; }
+      .resume-entry + .resume-entry { margin-top:6px; }
+      .resume-entry { break-inside:avoid; }
+      .resume-entry h3 { font-size:10pt; }
+      .resume-when { font:400 8pt/1.25 var(--font); }
+      .resume-details,.resume-bullets { font-size:9pt; line-height:1.3; margin-top:2px; }
+      .resume-bullets li+li { margin-top:2px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#resume">Skip to resume</a>
+  <header class="site-header"><div class="container resume-nav"><a class="wordmark" href="./"><span class="path-prefix">← ~/</span>srijan</a><button type="button" class="button button-primary" id="print-resume">Print / Save PDF <span aria-hidden="true">↗</span></button></div></header>
+  <main class="container">
+    <article class="resume-page" id="resume">
+      <header class="resume-heading"><h1>Srijan Erigela</h1><p>Software Engineering &amp; ML Systems · Rutgers University</p><div class="resume-links"><a href="mailto:srijanreddye@gmail.com">srijanreddye@gmail.com</a><a href="https://github.com/serigela">github.com/serigela</a><a href="https://www.linkedin.com/in/serigela/">linkedin.com/in/serigela</a></div></header>
+      <section class="resume-section"><h2>Education &amp; certification</h2><div class="resume-entry"><div class="resume-entry-head"><h3>Rutgers University · New Brunswick, NJ</h3><span class="resume-when">Expected May 2028</span></div><p class="resume-details">B.S. Computer Science · Minor in Finance<br>AWS Certified Cloud Practitioner · HackerRank SQL (Basic)</p></div></section>
+      <section class="resume-section"><h2>Experience</h2>
+        <div class="resume-entry"><div class="resume-entry-head"><h3>UBS · Incoming Software Engineering Intern</h3><span class="resume-when">Jun – Aug 2027</span></div><p class="resume-details">New York, NY</p></div>
+        <div class="resume-entry"><div class="resume-entry-head"><h3>Rutgers University · Undergraduate ML Systems Researcher</h3><span class="resume-when">Jan 2026 – Present</span></div><ul class="resume-bullets"><li>Develop Python and Go services and AWS data pipelines for distributed ML workloads.</li><li>Train, profile, and debug GPU-backed PyTorch workloads using Ray and CUDA; compare repeatable benchmarks.</li><li>Investigate retrieval and data-quality issues in RAG pipelines and maintain reproducible datasets and automated checks.</li></ul></div>
+        <div class="resume-entry"><div class="resume-entry-head"><h3>Otis · Digital Technology Project Assistant Intern</h3><span class="resume-when">Jun – Aug 2026</span></div><ul class="resume-bullets"><li>Developed Python/Java REST APIs and enterprise data integrations supporting a live elevator-unit status view.</li><li>Used SQL/Snowflake, Prometheus, Grafana, and OpenTelemetry to diagnose missing records, latency, and integration failures.</li><li>Supported Salesforce AI feature requirements, Docker, Jenkins CI/CD, integration testing, and release documentation.</li></ul></div>
+        <div class="resume-entry"><div class="resume-entry-head"><h3>MyTickets · Software Engineering Intern</h3><span class="resume-when">May – Aug 2025</span></div><ul class="resume-bullets"><li>Built ticketing and payment features across React, TypeScript, backend APIs, and relational SQL.</li><li>Authored a Node.js SDK and API documentation; implemented fraud detection in Python and tested transaction edge cases.</li></ul></div>
+      </section>
+      <section class="resume-section"><h2>Selected projects</h2>
+        <div class="resume-entry"><h3><a href="https://github.com/serigela/FeatureForge">FeatureForge</a></h3><p class="resume-details">Python · SQL · PostgreSQL · Docker · GitHub Actions</p><ul class="resume-bullets"><li>Built a local ML serving platform with synthetic transaction data, durable event delivery, replay-safe inference, feature parity, versioned models, canary/shadow scoring, drift and latency monitoring.</li></ul></div>
+        <div class="resume-entry"><h3><a href="https://github.com/serigela/SharpEdge-Quant">SharpEdge-Quant</a></h3><p class="resume-details">C++17 · Python · pybind11 · CMake</p><ul class="resume-bullets"><li>Integrated a C++ backtester and Python signal pipeline; implemented chronological holdout evaluation, train-only scaling, and next-bar execution with regression tests.</li></ul></div>
+        <div class="resume-entry"><h3><a href="https://github.com/serigela/LifeLoop-AI">LifeLoop-AI</a></h3><p class="resume-details">Python · asyncio · scikit-learn · Streamlit</p><ul class="resume-bullets"><li>Built four analytics agents connected by an asynchronous message bus, with a JSON CLI, sample datasets, dashboard, and tests.</li></ul></div>
+        <div class="resume-entry"><h3><a href="https://github.com/serigela/FinLoRA-FinanceLM">FinLoRA-FinanceLM</a></h3><p class="resume-details">PyTorch · Hugging Face · PEFT/LoRA · Gradio</p><ul class="resume-bullets"><li>Implemented financial NLP preprocessing, parameter-efficient fine-tuning, task-specific evaluation, and an interactive demonstration interface.</li></ul></div>
+      </section>
+      <section class="resume-section"><h2>Technical skills &amp; leadership</h2><p class="resume-details"><strong>Languages:</strong> Python, Java, C/C++, SQL, Go, TypeScript, JavaScript<br><strong>Infrastructure:</strong> AWS, Docker, Kubernetes, CI/CD, Linux, Ray, CUDA, PostgreSQL, Snowflake<br><strong>ML:</strong> PyTorch, Hugging Face, scikit-learn, RAG, LoRA, model evaluation<br><strong>Community:</strong> Rutgers Mobile App Development Club, Rutgers Blueprint, Eagle Scout</p></section>
+    </article>
+  </main>
+  <div class="resume-footer container"><a class="text-link" href="./">Back to portfolio <span aria-hidden="true">↗</span></a></div>
+  <script>document.getElementById('print-resume').addEventListener('click', () => window.print());</script>
+</body>
+</html>

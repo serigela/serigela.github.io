@@ -3,52 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="Srijan Erigela is a Rutgers computer science student and ML systems researcher building reliable software, useful AI, and thoughtful interfaces.">
-  <title>Srijan Erigela — Software & AI</title>
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="description" content="Srijan Erigela — Rutgers computer science student, ML systems researcher, and incoming software engineering intern at UBS. Explore backend, infrastructure, and applied AI projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Srijan Erigela — Software Engineering & ML Systems">
+  <meta property="og:description" content="Selected engineering work, research, and experience in backend systems and applied AI.">
+  <meta property="og:url" content="https://serigela.github.io/">
+  <link rel="canonical" href="https://serigela.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <style>
-    :root{color-scheme:dark;--bg:#101827;--surface:#172235;--surface2:#1d2a3e;--line:#34435a;--text:#f3f6f7;--muted:#aebdcb;--accent:#b9f266;--accent2:#77d0dc;--radius:22px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,a{font:inherit}a{color:inherit}button{cursor:pointer}::selection{background:var(--accent);color:#101827}
-    .wrap{width:min(1200px,calc(100% - 48px));margin:auto}.skip{position:absolute;top:-80px;left:12px;background:var(--accent);color:var(--bg);padding:10px 16px;z-index:20}.skip:focus{top:12px}
-    header{position:sticky;top:0;z-index:10;background:#101827ee;backdrop-filter:blur(18px);border-bottom:1px solid #34435a88}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:74px}.brand{font-size:1.08rem;font-weight:800;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}.brand span{color:var(--accent)}nav{display:flex;align-items:center;gap:28px}nav a{color:var(--muted);text-decoration:none;font-size:.93rem}nav a:hover,nav a:focus-visible{color:var(--accent)}.nav-contact{border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--text)}.nav-contact:hover{border-color:var(--accent)}
-    main{overflow:hidden}.hero{padding:102px 0 90px;display:grid;grid-template-columns:1.45fr .55fr;align-items:center;gap:44px;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.79rem}.eyebrow:before{content:"";width:18px;height:2px;background:var(--accent)}h1{font-size:clamp(3.4rem,8vw,7.4rem);line-height:.98;letter-spacing:-.075em;margin:24px 0 24px;max-width:850px}h1 em{font-style:normal;color:var(--accent)}.hero p{max-width:680px;color:var(--muted);font-size:clamp(1.08rem,1.6vw,1.3rem);line-height:1.6;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;padding:11px 20px;text-decoration:none;font-weight:700;border:1px solid var(--line);transition:transform .2s,border-color .2s,background .2s}.button:hover,.button:focus-visible{transform:translateY(-3px);border-color:var(--accent)}.button.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.button.primary:hover{background:#d0ff8d}.hero-art{width:min(100%,300px);aspect-ratio:1;margin:auto;position:relative;border:1px solid var(--line);border-radius:42px;background:radial-gradient(circle at 50% 50%,#2f4561 0,#172235 50%,#101827 74%);display:grid;place-items:center;transform:rotate(7deg)}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #688099;border-radius:50%;width:74%;height:74%}.hero-art:after{width:49%;height:49%;border-color:var(--accent2)}.orbit{font-size:clamp(5rem,10vw,8rem);line-height:1;letter-spacing:-.1em;font-weight:800;z-index:1;color:var(--accent);transform:rotate(-7deg)}.orbit-dot{position:absolute;width:19px;height:19px;border-radius:50%;background:var(--accent);right:8%;top:25%;box-shadow:0 0 32px #b9f266aa}.hero-art small{position:absolute;bottom:17px;right:22px;font-size:.72rem;color:var(--muted);transform:rotate(-7deg)}
-    section{padding:72px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.kicker{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}.section-head h2,.plain-heading{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.06em;margin:0}.section-head p{color:var(--muted);max-width:400px;margin:0}.divider{border-top:1px solid var(--line)}
-    .filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}.filter{border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);padding:9px 17px;font-size:.88rem;font-weight:700}.filter:hover,.filter:focus-visible{border-color:var(--accent);color:var(--text)}.filter.active{background:var(--accent);border-color:var(--accent);color:var(--bg)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{display:flex;flex-direction:column;min-height:315px;padding:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);position:relative;transition:transform .2s,border-color .2s,background .2s}.project:hover,.project:focus-within{transform:translateY(-4px);border-color:var(--accent2);background:var(--surface2)}.project[hidden]{display:none}.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.project-num{font-size:.85rem;color:var(--accent);font-weight:800}.project-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid #6e8ca0;border-radius:12px;color:var(--accent2);font-size:1.1rem}.project h3{font-size:clamp(1.5rem,2.7vw,2.15rem);letter-spacing:-.045em;margin:34px 0 10px}.project p{color:var(--muted);max-width:480px;margin:0 0 20px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.tag{border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:#c9d7e3;font-size:.75rem}.project button{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;color:transparent;border-radius:var(--radius)}.project button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.project button span{position:absolute;right:28px;bottom:27px;color:var(--accent);font-size:1.3rem}.project .tags{padding-right:38px}
-    .story-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px}.story-intro{font-size:1.26rem;color:#dce6ed;line-height:1.55;margin:20px 0}.story-intro strong{color:var(--accent)}.timeline{border-left:1px solid var(--line);padding-left:28px}.job{padding:0 0 36px;position:relative}.job:last-child{padding-bottom:0}.job:before{content:"";position:absolute;left:-34px;top:8px;width:11px;height:11px;background:var(--accent);border:4px solid var(--bg);border-radius:50%}.job-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.job h3{font-size:1.25rem;margin:0}.job time{white-space:nowrap;color:var(--muted);font-size:.83rem}.job .role{color:var(--accent2);font-size:.92rem;margin:2px 0 10px}.job p:last-child{color:var(--muted);margin:0}
-    .skills-layout{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.skill-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:25px}.skill-card h3{margin:0 0 18px;font-size:1.07rem}.skill-card p{color:var(--muted);margin:0;line-height:1.8}.education{display:flex;justify-content:space-between;align-items:center;gap:24px;border:1px solid var(--line);border-radius:var(--radius);padding:25px;margin-top:16px}.education h3{margin:0 0 3px}.education p{margin:0;color:var(--muted)}.education span{color:var(--accent);font-weight:700;white-space:nowrap}
-    .contact{background:var(--accent);color:var(--bg);border-radius:32px;padding:clamp(28px,6vw,65px);margin:60px 0 80px}.contact .kicker{color:#314c20}.contact h2{font-size:clamp(2.3rem,5.3vw,5.4rem);line-height:1.02;letter-spacing:-.065em;margin:0 0 20px;max-width:850px}.contact p{max-width:600px;font-size:1.1rem;margin:0 0 28px;color:#344422}.contact-links{display:flex;flex-wrap:wrap;gap:12px}.contact a{border:1px solid #263a1b;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:800}.contact a:hover,.contact a:focus-visible{background:var(--bg);color:var(--accent)}footer{display:flex;justify-content:space-between;gap:20px;padding:0 0 36px;color:var(--muted);font-size:.85rem}footer a{color:var(--muted)}
-    dialog{max-width:min(690px,calc(100vw - 30px));width:100%;max-height:min(85vh,850px);overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:25px;padding:30px;box-shadow:0 25px 100px #0009}dialog::backdrop{background:#06101cce;backdrop-filter:blur(5px)}.dialog-top{display:flex;justify-content:space-between;align-items:start;gap:15px}.dialog-top .kicker{margin-top:6px}.close{background:transparent;border:1px solid var(--line);color:var(--text);width:42px;height:42px;border-radius:50%;font-size:1.4rem;line-height:1}.close:hover{border-color:var(--accent)}dialog h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.05em;margin:20px 0}dialog .summary{font-size:1.07rem;color:#e0e9ef}dialog ul{padding-left:20px;color:var(--muted)}dialog li{margin:9px 0}dialog .tags{margin:22px 0}dialog a{color:var(--accent);text-underline-offset:4px;font-weight:700}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;padding:75px 0 65px}.hero-art{display:none}.story-grid{grid-template-columns:1fr;gap:28px}.skills-layout{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.section-head p{max-width:650px}}@media(max-width:620px){.wrap{width:min(100% - 30px,1200px)}.nav{min-height:66px}nav{gap:13px}nav a:not(.nav-contact){display:none}.nav-contact{padding:7px 13px;font-size:.85rem}.hero{padding:70px 0 48px}h1{font-size:clamp(3.3rem,13vw,5.5rem)}section{padding:55px 0}.project-grid,.skills-layout{grid-template-columns:1fr}.project{min-height:285px;padding:23px}.project h3{margin-top:24px}.job-top{display:block}.job time{display:block;margin-top:2px}.education{align-items:start;flex-direction:column}.contact{margin:40px 0 55px;border-radius:24px}footer{flex-direction:column}dialog{padding:23px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Srijan Erigela — Software Engineering & ML Systems</title>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header><div class="wrap nav"><a class="brand" href="#top" aria-label="Srijan Erigela, home">srijan<span>.</span></a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch</a></nav></div></header>
-  <main id="main">
-    <div class="wrap" id="top"><div class="hero"><div><div class="eyebrow">Software engineering + applied AI</div><h1>Making complex things <em>work.</em></h1><p>I'm Srijan Erigela, a Rutgers computer science student and ML systems researcher. I build reliable software, turn data into useful products, and like seeing how the pieces fit together.</p><div class="actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="https://github.com/serigela" target="_blank" rel="noopener noreferrer">GitHub</a><a class="button" href="https://www.linkedin.com/in/serigela/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div><div class="hero-art" aria-hidden="true"><span class="orbit">SE</span><span class="orbit-dot"></span><small>build · test · iterate</small></div></div></div>
-    <section class="divider" id="projects"><div class="wrap"><div class="section-head"><div><p class="kicker">Selected work</p><h2>Projects to explore</h2></div><p>From AI workflows to market simulations. Pick a theme, then open a project to see what I built.</p></div><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="ai" aria-pressed="false">AI & ML</button><button class="filter" data-filter="systems" aria-pressed="false">Systems</button><button class="filter" data-filter="web" aria-pressed="false">Web apps</button></div><div class="project-grid" id="project-grid">
-      <article class="project" data-category="systems ai"><div class="project-top"><span class="project-num">01 / Systems + finance</span><span class="project-icon" aria-hidden="true">⌁</span></div><h3>SharpEdge-Quant</h3><p>A C++ backtesting engine connected to Python analysis for repeatable market strategy experiments.</p><div class="tags"><span class="tag">C++</span><span class="tag">Python</span><span class="tag">pybind11</span><span class="tag">CMake</span></div><button type="button" data-project="sharpedge" aria-label="Explore SharpEdge-Quant"><span aria-hidden="true">↗</span></button></article>
-      <article class="project" data-category="ai web"><div class="project-top"><span class="project-num">02 / AI + product</span><span class="project-icon" aria-hidden="true">✳</span></div><h3>LifeLoop-AI</h3><p>Modular AI workflows that bring activity, finance, email, and insights into one understandable experience.</p><div class="tags"><span class="tag">Python</span><span class="tag">LLM APIs</span><span class="tag">React</span><span class="tag">Django</span></div><button type="button" data-project="lifeloop" aria-label="Explore LifeLoop-AI"><span aria-hidden="true">↗</span></button></article>
-      <article class="project" data-category="ai systems"><div class="project-top"><span class="project-num">03 / Machine learning</span><span class="project-icon" aria-hidden="true">◎</span></div><h3>FinLoRA-FinanceLM</h3><p>A financial language model pipeline organized around repeatable fine-tuning and task-specific evaluation.</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">LoRA</span></div><button type="button" data-project="finlora" aria-label="Explore FinLoRA-FinanceLM"><span aria-hidden="true">↗</span></button></article>
-      <article class="project" data-category="ai web"><div class="project-top"><span class="project-num">04 / Web + insights</span><span class="project-icon" aria-hidden="true">◈</span></div><h3>Sentivision</h3><p>A sentiment analysis web app that makes model output easier to inspect and understand.</p><div class="tags"><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">UX</span></div><button type="button" data-project="sentivision" aria-label="Explore Sentivision"><span aria-hidden="true">↗</span></button></article>
-    </div></div></section>
-    <section class="divider" id="experience"><div class="wrap story-grid"><div><p class="kicker">Where I've worked</p><h2 class="plain-heading">Research mindset.<br>Production habits.</h2><p class="story-intro">I enjoy work that moves between <strong>systems, data, and people</strong>—from tracing a pipeline failure to making an interface clearer.</p></div><div class="timeline"><article class="job"><div class="job-top"><h3>Rutgers University</h3><time>Jan 2026 – Present</time></div><p class="role">Undergraduate ML Systems Researcher</p><p>Building Python and Go services and AWS data pipelines for distributed ML workloads. I investigate bottlenecks, compare experiments, test changes, and document what the results actually show.</p></article><article class="job"><div class="job-top"><h3>Otis</h3><time>Jun – Aug 2026</time></div><p class="role">Digital Technology Project Assistant Intern</p><p>Built Python and Java APIs for enterprise data flows and helped surface real-time elevator-unit information in an application view. Used Docker, CI/CD, logs, and integration testing to make releases and troubleshooting more repeatable.</p></article><article class="job"><div class="job-top"><h3>MyTickets</h3><time>May – Aug 2025</time></div><p class="role">Software Engineering Intern</p><p>Worked across ticketing and payment features, backend services, and SQL data. Wrote a documented Node.js SDK and trained and evaluated a Python fraud-detection model for transaction review.</p></article></div></div></section>
-    <section class="divider" id="about"><div class="wrap"><div class="section-head"><div><p class="kicker">Toolbox & background</p><h2>Curious across the stack</h2></div><p>I care about clear interfaces, sound experiments, and software other people can extend.</p></div><div class="skills-layout"><div class="skill-card"><h3>Languages</h3><p>Python · Go · Java · C++ · SQL · TypeScript · JavaScript</p></div><div class="skill-card"><h3>Build & ship</h3><p>React · Next.js · Node.js · Django · REST APIs · AWS · Docker · CI/CD</p></div><div class="skill-card"><h3>Research & data</h3><p>Distributed ML · PyTorch · Hugging Face · Data pipelines · Testing · Benchmarks</p></div></div><div class="education"><div><h3>Rutgers University</h3><p>B.S. Computer Science · Minor in Finance · AWS Certified Cloud Practitioner</p></div><span>Expected May 2028</span></div></div></section>
-    <div class="wrap" id="contact"><div class="contact"><p class="kicker">Let's connect</p><h2>Have a project worth figuring out?</h2><p>I'm interested in software engineering and applied AI opportunities where thoughtful systems become useful products.</p><div class="contact-links"><a href="mailto:srijanreddye@gmail.com">Email me</a><a href="https://github.com/serigela" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/serigela/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Srijan Erigela, home"><span class="path-prefix">~/</span>srijan<span class="cursor" aria-hidden="true"></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="resume.html" class="nav-resume">Resume <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="status"><span class="status-dot" aria-hidden="true"></span> Incoming at UBS <span class="status-divider" aria-hidden="true"></span> Summer 2027</div>
+      <h1 id="hero-title">Srijan Erigela<span class="period">.</span></h1>
+      <p class="hero-positioning">Building reliable systems<br class="desktop-break"> and applied AI.</p>
+      <p class="hero-bio">Rutgers computer science student and ML systems researcher. I work across backend engineering, distributed ML, and cloud infrastructure, with a focus on thoughtful design and reproducible results.</p>
+      <div class="hero-meta" aria-label="Background"><span>Rutgers University</span><span class="meta-separator" aria-hidden="true">/</span><span>Computer Science + Finance</span><span class="meta-separator" aria-hidden="true">/</span><span>Class of 2028</span></div>
+      <div class="hero-actions">
+        <a class="button button-primary" href="mailto:srijanreddye@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://github.com/serigela">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
+        <a class="text-link hero-link" href="https://www.linkedin.com/in/serigela/">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title"><span class="section-index">01 /</span> Selected engineering work</h2>
+        <a class="text-link section-action" href="https://github.com/serigela?tab=repositories">All repos <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-meta"><span class="project-id">SYS-01</span><span>ML infrastructure</span></div>
+          <div class="project-content">
+            <h3><a href="https://github.com/serigela/FeatureForge">FeatureForge <span aria-hidden="true">↗</span></a></h3>
+            <p>An inspectable ML serving and data platform for synthetic transaction risk. Implements replay-safe event processing, feature parity, canary rollouts, and latency monitoring.</p>
+          </div>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>SQL</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li></ul>
+          <div class="project-links"><a href="https://github.com/serigela/FeatureForge">Source <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/FeatureForge#system-design">Spec <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/FeatureForge#quick-start">Run locally <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-meta"><span class="project-id">SYS-02</span><span>Quantitative systems</span></div>
+          <div class="project-content">
+            <h3><a href="https://github.com/serigela/SharpEdge-Quant">SharpEdge-Quant <span aria-hidden="true">↗</span></a></h3>
+            <p>A C++17 backtesting engine with a Python signal pipeline. Uses chronological evaluation, training-only scaling, and next-bar execution to reduce look-ahead bias.</p>
+          </div>
+          <ul class="tags" aria-label="Technologies"><li>C++17</li><li>Python</li><li>pybind11</li><li>CMake</li><li>scikit-learn</li></ul>
+          <div class="project-links"><a href="https://github.com/serigela/SharpEdge-Quant">Source <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/SharpEdge-Quant#evaluation-design">Spec <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/SharpEdge-Quant#setup">Run locally <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-meta"><span class="project-id">AI-03</span><span>Agent orchestration</span></div>
+          <div class="project-content">
+            <h3><a href="https://github.com/serigela/LifeLoop-AI">LifeLoop-AI <span aria-hidden="true">↗</span></a></h3>
+            <p>A multi-agent analytics demo that coordinates activity, finance, email, and insights over an asynchronous message bus. Includes a JSON CLI and Streamlit dashboard with sample data.</p>
+          </div>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>asyncio</li><li>pandas</li><li>Streamlit</li><li>scikit-learn</li></ul>
+          <div class="project-links"><a href="https://github.com/serigela/LifeLoop-AI">Source <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/LifeLoop-AI#architecture">Spec <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/LifeLoop-AI#quick-start">Run locally <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-meta"><span class="project-id">AI-04</span><span>Applied ML</span></div>
+          <div class="project-content">
+            <h3><a href="https://github.com/serigela/FinLoRA-FinanceLM">FinLoRA-FinanceLM <span aria-hidden="true">↗</span></a></h3>
+            <p>A financial NLP pipeline for parameter-efficient language-model fine-tuning. Organizes preprocessing, LoRA training, task-specific evaluation, and an interactive Gradio interface.</p>
+          </div>
+          <ul class="tags" aria-label="Technologies"><li>PyTorch</li><li>Hugging Face</li><li>PEFT / LoRA</li><li>Gradio</li></ul>
+          <div class="project-links"><a href="https://github.com/serigela/FinLoRA-FinanceLM">Source <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/FinLoRA-FinanceLM#-project-structure">Spec <span aria-hidden="true">↗</span></a><a href="https://github.com/serigela/FinLoRA-FinanceLM#-quick-start">Run locally <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <div class="more-work"><span><strong>Also built:</strong> Sentivision — sentiment and chart-analysis web app</span><a class="text-link" href="https://github.com/serigela/Sentivision">Source <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title"><span class="section-index">02 /</span> Experience log</h2></div>
+      <div class="experience-list">
+        <article class="experience-row incoming">
+          <div class="experience-date"><time datetime="2027-06">Jun 2027</time><span aria-hidden="true"> — </span><time datetime="2027-08">Aug 2027</time><span class="incoming-label"><span class="status-dot"></span> Incoming</span></div>
+          <div class="experience-main"><div class="experience-title"><h3>UBS</h3><span class="location">New York, NY</span></div><p class="role">Software Engineering Intern</p><p class="experience-note">Incoming summer internship in technology.</p></div>
+        </article>
+        <article class="experience-row">
+          <div class="experience-date"><time datetime="2026-01">Jan 2026</time><span aria-hidden="true"> — </span><span>Present</span></div>
+          <div class="experience-main"><div class="experience-title"><h3>Rutgers University</h3><span class="location">New Brunswick, NJ</span></div><p class="role">Undergraduate ML Systems Researcher</p><ul class="impact-list"><li>Develop Python and Go services and AWS data pipelines for distributed ML workloads.</li><li>Profile GPU-backed PyTorch workloads with Ray and CUDA; benchmark execution and debug reliability issues.</li></ul></div>
+        </article>
+        <article class="experience-row">
+          <div class="experience-date"><time datetime="2026-06">Jun 2026</time><span aria-hidden="true"> — </span><time datetime="2026-08">Aug 2026</time></div>
+          <div class="experience-main"><div class="experience-title"><h3>Otis</h3></div><p class="role">Digital Technology Project Assistant Intern</p><ul class="impact-list"><li>Developed Python and Java APIs and data integrations supporting live elevator-unit status for field teams.</li><li>Used Snowflake, Prometheus, Grafana, and OpenTelemetry to investigate missing records, latency, and integration failures.</li></ul></div>
+        </article>
+        <article class="experience-row">
+          <div class="experience-date"><time datetime="2025-05">May 2025</time><span aria-hidden="true"> — </span><time datetime="2025-08">Aug 2025</time></div>
+          <div class="experience-main"><div class="experience-title"><h3>MyTickets</h3></div><p class="role">Software Engineering Intern</p><ul class="impact-list"><li>Built ticketing and payment features across React, TypeScript, backend APIs, and relational SQL.</li><li>Authored a Node.js SDK and API documentation; implemented and tested a Python fraud-detection workflow.</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><h2 id="about-title"><span class="section-index">03 /</span> Background &amp; tools</h2></div>
+      <div class="background-grid">
+        <div class="background-card education-card"><div class="background-label">Education</div><h3>Rutgers University</h3><p>B.S. Computer Science<br>Minor in Finance</p><p class="mono muted">Expected May 2028</p><div class="credential"><span class="credential-mark" aria-hidden="true">✓</span><span>AWS Certified Cloud Practitioner</span></div></div>
+        <div class="background-card tool-card"><div class="background-label">Technical toolkit</div><dl><div><dt>Languages</dt><dd>Python, Go, Java, C/C++, SQL, TypeScript</dd></div><div><dt>Cloud &amp; data</dt><dd>AWS, Docker, Kubernetes, PostgreSQL, Snowflake, CI/CD</dd></div><div><dt>ML systems</dt><dd>PyTorch, Ray, CUDA, Hugging Face, scikit-learn</dd></div></dl></div>
+      </div>
+      <div class="community"><span class="mono muted">Community</span><span>Rutgers Mobile App Development Club · Rutgers Blueprint · Eagle Scout</span></div>
+    </section>
+
+    <section id="contact" class="contact-panel" aria-labelledby="contact-title">
+      <div><h2 id="contact-title">Let's connect.</h2><p>Open to conversations about engineering, research, and future opportunities.</p></div>
+      <a class="button button-primary" href="mailto:srijanreddye@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+    </section>
   </main>
-  <div class="wrap"><footer><span>© <span id="year">2026</span> Srijan Erigela</span></footer></div>
-  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p class="kicker" id="dialog-kind"></p><button class="close" type="button" aria-label="Close project details">×</button></div><h2 id="dialog-title"></h2><p class="summary" id="dialog-summary"></p><ul id="dialog-points"></ul><div class="tags" id="dialog-tags"></div><a id="dialog-link" href="#" target="_blank" rel="noopener noreferrer" hidden>View project on GitHub</a></dialog>
-  <script>
-    const projects={
-      sharpedge:{kind:'Systems + finance',title:'SharpEdge-Quant',summary:'A backtesting platform built to explore market strategies with reproducible inputs and measurable behavior.',points:['Built a C++ engine with separate market-data ingestion, strategy, and evaluation stages.','Connected the engine to Python analysis through pybind11.','Made capital, slippage, and latency configurable to compare simulation results and reason about performance.'],tags:['C++','Python','pybind11','CMake'],link:'https://github.com/serigela/SharpEdge-Quant'},
-      lifeloop:{kind:'AI + product',title:'LifeLoop-AI',summary:'An AI application that coordinates different streams of personal information into explainable insights.',points:['Designed modular activity, finance, email, and insight workflows coordinated by an orchestrator.','Separated input handling, agent logic, and presentation so each part could be tested and revised.','Built application surfaces and APIs using Python and web technologies.'],tags:['Python','LLM APIs','React','Django','AWS']},
-      finlora:{kind:'Machine learning',title:'FinLoRA-FinanceLM',summary:'A financial language pipeline focused on repeatable experiments and evaluation across different tasks.',points:['Organized data preparation, parameter-efficient fine-tuning, evaluation, and demo components.','Compared sentiment classification, earnings summarization, and financial Q&A with task-specific measures.','Documented output limitations instead of relying on one aggregate score.'],tags:['Python','PyTorch','Hugging Face','LoRA']},
-      sentivision:{kind:'Web + insights',title:'Sentivision',summary:'A sentiment-analysis interface that turns unstructured input into results people can inspect.',points:['Built a TypeScript and Next.js web application for sentiment-analysis output.','Iterated on interface behavior and usability through testing and feedback.','Used Git to manage changes while checking output and edge cases.'],tags:['TypeScript','Next.js','Git']}
-    };
-    document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{const value=button.dataset.filter;document.querySelectorAll('.filter').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active))});document.querySelectorAll('.project').forEach(card=>card.hidden=value!=='all'&&!card.dataset.category.split(' ').includes(value))}));
-    const dialog=document.getElementById('project-dialog');const link=document.getElementById('dialog-link');document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{const p=projects[button.dataset.project];document.getElementById('dialog-kind').textContent=p.kind;document.getElementById('dialog-title').textContent=p.title;document.getElementById('dialog-summary').textContent=p.summary;document.getElementById('dialog-points').replaceChildren(...p.points.map(point=>{const li=document.createElement('li');li.textContent=point;return li}));document.getElementById('dialog-tags').replaceChildren(...p.tags.map(tag=>{const span=document.createElement('span');span.className='tag';span.textContent=tag;return span}));link.hidden=!p.link;if(p.link)link.href=p.link;dialog.showModal()}));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+
+  <footer class="site-footer container">
+    <div class="footer-left"><a href="https://github.com/serigela">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/serigela/">LinkedIn <span aria-hidden="true">↗</span></a><a href="mailto:srijanreddye@gmail.com">Email <span aria-hidden="true">↗</span></a></div>
+    <div class="footer-right"><span>© 2026 Srijan Erigela</span><span class="build-info">v2.0</span><span class="server-status"><span class="status-dot" aria-hidden="true"></span> 200 OK</span></div>
+  </footer>
 </body>
 </html>
